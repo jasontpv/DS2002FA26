@@ -5,6 +5,7 @@ Notebooks in this folder are not tied to a class day and there is nothing to sub
 | Notebook | What it answers |
 |---|---|
 | `Colab File Persistence and Google Drive — Reference.ipynb` | Where files go on Colab, why they vanish, and how to mount Google Drive so they don't |
+| `Pulling ESPN Data, a Talk-Through and Cookbook — Reference.ipynb` | How an ESPN request is built and read, followed by fifteen recipes you can copy: games by date, schedules, box scores, player lines, polls, win probability, scoring runs, and a Beautiful Soup scrape |
 
 ---
 
