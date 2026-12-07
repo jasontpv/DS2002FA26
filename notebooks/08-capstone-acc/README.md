@@ -16,7 +16,7 @@ The capstone has a single graded submission, due **Friday, December 18, 2026, at
 | Mon Nov 30 | Lecture: Analysis Clinic with SQL in SQLite | Patterns for the questions: one row per team, ratings before a game, window functions, safe reloads. |
 | Wed Dec 2 | Studio: Building and Publishing Your API | Build the API on a practice database, deploy your own, and outline the recorded presentation. |
 | Fri Dec 4 | Check-in: Capstone Progress Check | Rehearse the final notebook. |
-| Mon Dec 7 | Wrap-up lecture, the last class meeting | No notebook for this day. |
+| Mon Dec 7 | Wrap-up lecture, the last class meeting | No notebook for this day. `DS2002 Capstone — Final Stretch.pdf` is the one-page checklist for the last eleven days. |
 | Fri Dec 18 | No class | **Final submission due at 11:59 pm ET**, including the presentation video. |
 
 ## What else is in this folder
